@@ -17,4 +17,4 @@ React · Next.js · TypeScript · JavaScript · CSS
 
 ## Contact
 
-[LinkedIn](https://www.linkedin.com/in/rokaya-ghallab-76385721b) · Email: [add your email] · Portfolio: [add your portfolio link]
+[LinkedIn](https://www.linkedin.com/in/rokaya-ghallab-76385721b) · Email: [rokayaghallab4@gmail.com](mailto:rokayaghallab4@gmail.com) · Portfolio: [rokaya-portofolioo.vercel.app](https://rokaya-portofolioo.vercel.app/)
